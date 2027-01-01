@@ -1,26 +1,51 @@
 
-// Mobile navigation
+// Mobile navigation menu
 
 const menuBtn = document.getElementById("menuBtn");
-const navLinks = document.getElementById("navLinks");
+const navbar = document.getElementById("navbar");
 
 menuBtn.addEventListener("click", function () {
-    navLinks.classList.toggle("open");
+    navbar.classList.toggle("active");
 });
 
-// Close navigation after selecting a section
+// Close menu after clicking a navigation link
 
-document.querySelectorAll(".nav-links a").forEach(function (link) {
-
+document.querySelectorAll("#navbar a").forEach(function (link) {
     link.addEventListener("click", function () {
-        navLinks.classList.remove("open");
+        navbar.classList.remove("active");
     });
-
 });
 
-// Automatically update the year
+// Automatically update copyright year
 
 document.getElementById("year").textContent =
     new Date().getFullYear();
 
-console.log("Welcome to Sandhya's Portfolio!");
+// Contact form
+
+document.getElementById("contactForm").addEventListener("submit",
+    function (event) {
+
+        event.preventDefault();
+
+        const name = document.getElementById("name").value.trim();
+        const email = document.getElementById("email").value.trim();
+        const message = document.getElementById("message").value.trim();
+
+        const subject = encodeURIComponent(
+            "Portfolio Contact Message from " + name
+        );
+
+        const body = encodeURIComponent(
+            "Name: " + name +
+            "\nEmail: " + email +
+            "\n\nMessage:\n" + message
+        );
+
+        const mailtoLink =
+            "mailto:ksandhyachp@gmail.com?subject=" +
+            subject + "&body=" + body;
+
+        window.location.href = mailtoLink;
+    }
+);
