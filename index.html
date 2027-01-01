@@ -5,373 +5,350 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
 
-    <title>Kurakula Sandhya | Personal Portfolio</title>
+    <title>Kurakula Sandhya | Portfolio</title>
 
     <link rel="stylesheet" href="style.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
 </head>
 
 <body>
 
-<!-- NAVIGATION -->
-<header>
-    <nav class="navbar">
+    <!-- Navigation -->
+    <header>
         <a href="#home" class="logo">Sandhya.</a>
 
-        <button class="menu-btn" id="menuBtn"
-                aria-label="Toggle navigation">☰</button>
+        <nav id="navbar">
+            <a href="#home">Home</a>
+            <a href="#about">About</a>
+            <a href="#skills">Skills</a>
+            <a href="#projects">Projects</a>
+            <a href="#education">Education</a>
+            <a href="#certificates">Certificates</a>
+            <a href="#contact">Contact</a>
+        </nav>
 
-        <ul class="nav-links" id="navLinks">
-            <li><a href="#home">Home</a></li>
-            <li><a href="#about">About</a></li>
-            <li><a href="#skills">Skills</a></li>
-            <li><a href="#projects">Projects</a></li>
-            <li><a href="#education">Education</a></li>
-            <li><a href="#certificates">Certificates</a></li>
-            <li><a href="#contact">Contact</a></li>
-        </ul>
-    </nav>
-</header>
+        <button class="menu-btn" id="menuBtn" aria-label="Toggle menu">
+            ☰
+        </button>
+    </header>
 
-<!-- HOME -->
-<section id="home" class="home">
+    <!-- Home -->
+    <section class="home" id="home">
 
-    <div class="home-text">
-        <p class="welcome">WELCOME TO MY PORTFOLIO</p>
+        <div class="home-content">
+            <p class="intro">Hello, I'm</p>
 
-        <h1>Hello, I'm <span>Kurakula Sandhya</span></h1>
+            <h1>Kurakula Sandhya</h1>
 
-        <h2>Aspiring SOC Analyst | Aspiring Data Analyst</h2>
+            <h2>
+                Aspiring SOC Analyst
+                <span>|</span>
+                Aspiring Data Analyst
+            </h2>
 
-        <p>
-            I am a final-year B.Tech Computer Science and Engineering
-            student interested in cybersecurity, security operations,
-            network analysis and data analytics.
+            <p>
+                Final-year B.Tech Computer Science student passionate
+                about Cybersecurity, Network Security and Data Analytics.
+                I enjoy learning new technologies and solving problems.
+            </p>
 
-            I enjoy learning new technologies, solving problems
-            and developing practical projects.
+            <div class="social-links">
+                <a href="https://www.linkedin.com/in/kurakula-sandhya"
+                   target="_blank" rel="noopener noreferrer">
+                    LinkedIn
+                </a>
+
+                <a href="https://github.com/SandhyaK6321"
+                   target="_blank" rel="noopener noreferrer">
+                    GitHub
+                </a>
+            </div>
+
+            <div class="home-buttons">
+                <a href="#contact" class="btn">Message Me</a>
+
+                <a href="assets/Sandhya_Resume.pdf"
+                   target="_blank" rel="noopener noreferrer"
+                   class="btn btn-outline">
+                    View Resume
+                </a>
+            </div>
+        </div>
+
+        <div class="home-image">
+            <img src="assets/profile_photo.webp.jpeg"
+                 alt="Kurakula Sandhya profile photo">
+        </div>
+
+    </section>
+
+    <!-- About -->
+    <section class="section" id="about">
+
+        <h2 class="heading">About <span>Me</span></h2>
+
+        <div class="about-content">
+            <h3>B.Tech Computer Science Student</h3>
+
+            <p>
+                I am Kurakula Sandhya, a final-year B.Tech Computer
+                Science student at Sri Venkateswara College of
+                Engineering and Technology.
+
+                I am interested in Cybersecurity, Security Operations
+                Center (SOC) Analysis, Network Security and Data Analytics.
+
+                I have practical learning experience with Python,
+                Wireshark, Flask, SQL and web technologies.
+
+                My goal is to start my professional career in the
+                cybersecurity field and continuously improve my
+                technical skills.
+            </p>
+        </div>
+
+    </section>
+
+    <!-- Skills -->
+    <section class="section" id="skills">
+
+        <h2 class="heading">My <span>Skills</span></h2>
+
+        <div class="skills-container">
+
+            <div class="skill-box">
+                <h3>Programming</h3>
+                <p>Python</p>
+                <p>C Programming</p>
+                <p>Java (Basic)</p>
+            </div>
+
+            <div class="skill-box">
+                <h3>Web Technologies</h3>
+                <p>HTML</p>
+                <p>CSS</p>
+                <p>JavaScript</p>
+            </div>
+
+            <div class="skill-box">
+                <h3>Cybersecurity Tools</h3>
+                <p>Wireshark</p>
+                <p>Network Analysis</p>
+                <p>Packet Analysis</p>
+            </div>
+
+            <div class="skill-box">
+                <h3>Database & Frameworks</h3>
+                <p>SQL</p>
+                <p>SQLite</p>
+                <p>Flask (Basic)</p>
+            </div>
+
+            <div class="skill-box">
+                <h3>Other Tools</h3>
+                <p>VS Code</p>
+                <p>MS Word</p>
+                <p>MS Excel</p>
+            </div>
+
+        </div>
+
+    </section>
+
+    <!-- Projects -->
+    <section class="section" id="projects">
+
+        <h2 class="heading">My <span>Projects</span></h2>
+
+        <div class="projects-container">
+
+            <div class="project-card">
+                <h3>AI-Powered Cyber Incident Detection</h3>
+
+                <p>
+                    A project focused on detecting and responding
+                    to cyber incidents in a simulated cloud environment
+                    using Python, Flask, machine learning concepts
+                    and SQLite.
+                </p>
+
+                <h4>Technologies</h4>
+                <p>Python | Flask | Machine Learning | SQLite</p>
+            </div>
+
+            <div class="project-card">
+                <h3>Network Analysis Using Wireshark</h3>
+
+                <p>
+                    Analyzing network packets and understanding
+                    communication protocols such as TCP, DNS,
+                    HTTP and ICMP using Wireshark.
+                </p>
+
+                <h4>Technologies</h4>
+                <p>Wireshark | Networking | Packet Analysis</p>
+            </div>
+
+            <div class="project-card">
+                <h3>Digital Forensics-Based Early Detection</h3>
+
+                <p>
+                    A project focused on digital forensics and
+                    early detection of ongoing cyber-attacks
+                    through network traffic analysis.
+                </p>
+
+                <h4>Technologies</h4>
+                <p>Python | Wireshark | Flask</p>
+            </div>
+
+        </div>
+
+    </section>
+
+    <!-- Education -->
+    <section class="section" id="education">
+
+        <h2 class="heading">My <span>Education</span></h2>
+
+        <div class="education-container">
+
+            <div class="education-card">
+                <h3>B.Tech - Computer Science and Engineering</h3>
+                <p>Sri Venkateswara College of Engineering and Technology</p>
+                <p>Expected Graduation: 2027</p>
+                <p>CGPA: 7.74</p>
+            </div>
+
+            <div class="education-card">
+                <h3>Intermediate</h3>
+                <p>Percentage: 50.7%</p>
+            </div>
+
+            <div class="education-card">
+                <h3>SSC</h3>
+                <p>Marks: 442</p>
+            </div>
+
+        </div>
+
+    </section>
+
+    <!-- Internship -->
+    <section class="section" id="internship">
+
+        <h2 class="heading">My <span>Internship</span></h2>
+
+        <div class="education-card">
+            <h3>Cybersecurity Internship</h3>
+
+            <p>Wayeva Innovation</p>
+            <p>Duration: 3 Months</p>
+
+            <p>
+                Learned network traffic analysis, packet capturing,
+                packet filtering and networking protocols using
+                Wireshark.
+            </p>
+        </div>
+
+    </section>
+
+    <!-- Certificates -->
+    <section class="section" id="certificates">
+
+        <h2 class="heading">My <span>Certificates</span></h2>
+
+        <div class="certificate-container">
+
+            <div class="certificate-card">
+                <h3>Natural Language Processing</h3>
+                <p>NPTEL - 12 Weeks</p>
+            </div>
+
+            <div class="certificate-card">
+                <h3>Cybersecurity Internship</h3>
+                <p>Wayeva Innovation - 3 Months</p>
+            </div>
+
+            <div class="certificate-card">
+                <h3>Generative AI Internship</h3>
+                <p>Blackbuks - 1 Month</p>
+            </div>
+
+        </div>
+
+    </section>
+
+    <!-- Resume -->
+    <section class="section" id="resume">
+
+        <h2 class="heading">My <span>Resume</span></h2>
+
+        <p class="resume-text">
+            Interested in my profile? View or download my resume.
         </p>
 
-        <div class="home-buttons">
-            <a href="#projects" class="btn">View My Work</a>
+        <div class="resume-buttons">
 
             <a href="assets/Sandhya_Resume.pdf"
-               target="_blank" class="btn outline">
+               target="_blank" rel="noopener noreferrer"
+               class="btn">
                 View Resume
             </a>
 
             <a href="assets/Sandhya_Resume.pdf"
-               download class="btn outline">
+               download class="btn btn-outline">
                 Download Resume
             </a>
+
         </div>
-    </div>
 
-    <div class="profile-image">
-        <img src="assets/profile-photo.webp.jpeg"
-             alt="Kurakula Sandhya profile photo">
-    </div>
+    </section>
 
-</section>
+    <!-- Contact -->
+    <section class="section" id="contact">
 
-<!-- ABOUT -->
-<section id="about" class="section">
+        <h2 class="heading">Contact <span>Me</span></h2>
 
-    <h2 class="section-title">About <span>Me</span></h2>
+        <div class="contact-container">
 
-    <div class="about-box">
+            <p>Email: ksandhyachp@gmail.com</p>
+            <p>Phone: 8328297629</p>
+            <p>Location: Hindupur, Andhra Pradesh</p>
 
+            <form id="contactForm">
+
+                <input type="text" id="name"
+                       placeholder="Your Name" required>
+
+                <input type="email" id="email"
+                       placeholder="Your Email" required>
+
+                <textarea id="message"
+                          placeholder="Your Message"
+                          rows="6" required></textarea>
+
+                <button type="submit" class="btn">
+                    Send Message
+                </button>
+
+            </form>
+
+        </div>
+
+    </section>
+
+    <!-- Footer -->
+    <footer>
         <p>
-            I am Kurakula Sandhya, a B.Tech Computer Science and
-            Engineering(CYBERSECURITY) student at Sri Venkateswara College of
-            Engineering and Technology.
-
-            I am passionate about technology and interested in
-            cybersecurity and data analytics.
-
-            My cybersecurity interests include network traffic
-            analysis, digital forensics, threat detection and
-            security operations.
-
-            I am also interested in working with data using
-            Python, SQL and MS Excel.
-
-            My goal is to improve my technical knowledge,
-            gain practical experience and build a successful
-            career in the IT industry.
+            © <span id="year"></span> Kurakula Sandhya.
+            All Rights Reserved.
         </p>
+    </footer>
 
-    </div>
-</section>
-
-<!-- SKILLS -->
-<section id="skills" class="section">
-
-    <h2 class="section-title">My <span>Skills</span></h2>
-
-    <div class="cards">
-
-        <div class="card">
-            <h3>Cybersecurity</h3>
-            <p>Network Analysis</p>
-            <p>Wireshark</p>
-            <p>Digital Forensics Fundamentals</p>
-            <p>Threat Detection Fundamentals</p>
-        </div>
-
-        <div class="card">
-            <h3>Programming</h3>
-            <p>Python</p>
-            <p>HTML</p>
-            <p>CSS</p>
-            <p>JavaScript</p>
-        </div>
-
-        <div class="card">
-            <h3>Data Analytics</h3>
-            <p>MS Excel</p>
-            <p>SQL</p>
-            <p>Data Analysis Fundamentals</p>
-        </div>
-
-        <div class="card">
-            <h3>Tools & Frameworks</h3>
-            <p>VS Code</p>
-            <p>Flask (Basic)</p>
-            <p>Wireshark</p>
-        </div>
-
-    </div>
-</section>
-
-<!-- PROJECTS -->
-<section id="projects" class="section">
-
-    <h2 class="section-title">My <span>Projects</span></h2>
-
-    <div class="cards">
-
-        <div class="card project-card">
-            <h3>AI-Powered Cyber Incident Detection</h3>
-
-            <p>
-                A project focused on efficient cyber incident
-                detection and response in simulated cloud
-                environments.
-            </p>
-
-            <p><strong>Technologies:</strong></p>
-            <p>Python, Flask, Machine Learning, SQLite</p>
-
-            <span class="status">Academic Project</span>
-        </div>
-
-        <div class="card project-card">
-            <h3>Network Analysis Using Wireshark</h3>
-
-            <p>
-                Practiced capturing and analyzing network
-                packets and studied TCP handshake, DNS,
-                HTTP and ICMP protocols.
-            </p>
-
-            <p><strong>Tool:</strong></p>
-            <p>Wireshark</p>
-
-            <span class="status">Internship Project</span>
-        </div>
-
-        <div class="card project-card">
-            <h3>Fronesis – Digital Forensics</h3>
-
-            <p>
-                Digital forensics-based early detection of
-                ongoing cyber-attacks using network traffic
-                analysis and forensic concepts.
-            </p>
-
-            <p><strong>Technologies:</strong></p>
-            <p>Python, Wireshark, Flask</p>
-
-            <span class="status">Project in progress</span>
-        </div>
-
-    </div>
-</section>
-
-<!-- EDUCATION -->
-<section id="education" class="section">
-
-    <h2 class="section-title">My <span>Education</span></h2>
-
-    <div class="cards">
-
-        <div class="card">
-            <h3>B.Tech – CSE(CYBERSECURITY)</h3>
-            <p>Sri Venkateswara College of Engineering and Technology</p>
-            <p>Expected Graduation: 2027</p>
-            <p>CGPA: 7.74</p>
-        </div>
-
-    </div>
-</section>
-
-<!-- INTERNSHIP -->
-<section id="internship" class="section">
-
-    <h2 class="section-title">Internship <span>Experience</span></h2>
-
-    <div class="card internship-card">
-
-        <h3>Wayeva Innovation</h3>
-
-        <p>Domain: Cybersecurity</p>
-
-        <p>Duration: 3 Months</p>
-
-        <p>
-            Gained exposure to network traffic analysis,
-            packet capturing and filtering with Wireshark,
-            and fundamental networking protocols.
-        </p>
-
-    </div>
-</section>
-
-<!-- CERTIFICATES -->
-<section id="certificates" class="section">
-
-    <h2 class="section-title">My <span>Certificates</span></h2>
-
-    <div class="cards">
-
-        <div class="card">
-            <h3>NPTEL</h3>
-            <p>Natural Language Processing</p>
-            <p>12 Weeks</p>
-        </div>
-
-        <div class="card">
-            <h3>Wayeva Innovation</h3>
-            <p>Cybersecurity Internship Certificate</p>
-            <p>3 Months</p>
-        </div>
-
-        <div class="card">
-            <h3>Blackbuks</h3>
-            <p>Internship / Generative AI</p>
-            <p>1 Month</p>
-        </div>
-
-    </div>
-</section>
-
-<!-- RESUME -->
-<section id="resume" class="section">
-
-    <h2 class="section-title">My <span>Resume</span></h2>
-
-    <div class="resume-box">
-
-        <h3>Interested in knowing more about me?</h3>
-
-        <p>
-            View or download my resume to learn about
-            my education, skills, projects and internship.
-        </p>
-
-        <div class="home-buttons">
-            <a href="assets/Sandhya_Resume.pdf"
-               target="_blank" class="btn">
-                View Resume
-            </a>
-
-            <a href="assets/Sandhya_Resume.pdf"
-               download class="btn outline">
-                Download Resume
-            </a>
-        </div>
-
-    </div>
-</section>
-
-<!-- CONTACT -->
-<section id="contact" class="section">
-
-    <h2 class="section-title">Contact <span>Me</span></h2>
-
-    <div class="contact-box">
-
-        <h3>Let's Connect!</h3>
-
-        <p>
-            Email:
-            <a href="mailto:ksandhyachp@gmail.com">
-                ksandhyachp@gmail.com
-            </a>
-        </p>
-
-        <p>
-            LinkedIn:
-            <a href="https://www.linkedin.com/in/kurakula-sandhya"
-               target="_blank" rel="noopener">
-                https://www.linkedin.com/in/kurakula-sandhya
-            </a>
-        </p>
-        <p>
-            GitHub:
-            <a href="https://github.com/kurakulasandhya"
-               target="_blank" rel="noopener">
-               https://github.com/SandhyaK6321
-            </a>
-        </p>
-        <p>
-            Have a question, opportunity or project idea?
-            Feel free to send me a message.
-        </p>
-
-        <form action="mailto:ksandhyachp@gmail.com"
-              method="post"
-              enctype="text/plain">
-
-            <input type="text"
-                   name="Name"
-                   placeholder="Your Name"
-                   required>
-
-            <input type="email"
-                   name="Email"
-                   placeholder="Your Email"
-                   required>
-
-            <input type="text"
-                   name="Subject"
-                   placeholder="Subject">
-
-            <textarea name="Message"
-                      rows="5"
-                      placeholder="Write your message here..."
-                      required></textarea>
-
-            <button type="submit" class="btn">
-                Message Me
-            </button>
-
-        </form>
-
-    </div>
-</section>
-
-<!-- FOOTER -->
-<footer>
-    <p>
-        © <span id="year"></span> Kurakula Sandhya.
-        All Rights Reserved.
-    </p>
-
-    <a href="#home">Back to Top ↑</a>
-</footer>
-
-<script src="script.js"></script>
+    <script src="script.js"></script>
 
 </body>
 </html>
